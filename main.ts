@@ -16,6 +16,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// One line, 431 characters, written verbatim to /output/entry.txt.
 const LINE =
   "Get blistered crust, garlicky tomato, browned mozzarella and smoky chicken in a 1 kg pizza with about 140g protein. Stretch 400g dough to 32cm; par-bake on a preheated metal tray at 250C for 5 min. Add 150g garlic passata, 200g mozzarella, 200g cooked chicken breast and 1/2 tsp smoked paprika; bake 10-12 min until browned. Weigh after baking and add drained roasted peppers to reach 1 kg. Your protein shake can clear its locker.";
 
